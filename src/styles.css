@@ -42,6 +42,7 @@
 }
 
 :root {
+  color-scheme: light;
   --radius: 0.25rem;
 
   --cream: oklch(0.973 0.014 84);
@@ -84,12 +85,14 @@
   }
 
   html {
+    color-scheme: light;
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
     -webkit-font-smoothing: antialiased;
   }
 
   body {
+    color-scheme: light;
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);

@@ -1,6 +1,6 @@
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
-import heroImg from "@/assets/lemdina-restaurant.png";
+import heroImg from "@/assets/image.png";
 
 export function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -17,21 +17,20 @@ export function Hero() {
         <motion.div style={{ y, scale }} className="absolute inset-0">
           <img
             src={heroImg}
-            alt="Façade nocturne du restaurant Lemdina à Tunis, éclairée de violet"
+            alt="Façade du restaurant Lemdina à Tunis au coucher du soleil"
             width={1920}
             height={1280}
-            className="h-full w-full object-cover"
+            className="h-full w-full object-cover object-center brightness-100 saturate-100 contrast-100"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/60 to-ink/85" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,oklch(0.238_0.017_60/0.55)_100%)]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/10 to-black/20" />
         </motion.div>
 
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.3, duration: 1 }}
-          className="absolute inset-x-0 bottom-8 z-10 px-6 text-center text-[0.65rem] tracking-[0.3em] text-primary-foreground/80 uppercase"
-          style={{ textShadow: "0 1px 10px oklch(0.238 0.017 60 / 0.6)" }}
+          className="absolute inset-x-0 bottom-8 z-10 px-6 text-center text-[0.65rem] font-medium tracking-[0.3em] text-white uppercase"
+          style={{ textShadow: "0 2px 18px rgba(0,0,0,0.7), 0 0 18px rgba(0,0,0,0.35)" }}
         >
           Cuisine tunisienne • Petit déjeuner • Déjeuner • Dîner
         </motion.p>

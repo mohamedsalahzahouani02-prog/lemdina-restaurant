@@ -22,8 +22,9 @@ export function Navbar() {
         <a
           href="#accueil"
           className={`font-display text-2xl tracking-[0.28em] transition-colors ${
-            scrolled ? "text-foreground" : "text-primary-foreground"
+            scrolled ? "text-foreground" : "text-white"
           }`}
+          style={{ textShadow: scrolled ? "none" : "0 2px 12px rgba(0,0,0,0.5)" }}
         >
           LEMDINA
         </a>
@@ -36,8 +37,9 @@ export function Navbar() {
               className={`group relative text-[0.8rem] tracking-wide transition-colors ${
                 scrolled
                   ? "text-muted-foreground hover:text-foreground"
-                  : "text-primary-foreground/85 hover:text-primary-foreground"
+                  : "text-white/95 hover:text-white"
               }`}
+              style={scrolled ? undefined : { textShadow: "0 2px 10px rgba(0,0,0,0.45)" }}
             >
               {l.label}
               <span className="absolute -bottom-1 left-0 h-px w-0 bg-terracotta transition-all duration-300 group-hover:w-full" />
